@@ -1,0 +1,4 @@
+File compression using Huffman coding is a lossless method that shrinks data size 
+without losing any original information.
+The algorithm works by counting how often each character appears in a file and building a binary tree based on those frequencies.
+Characters that appear frequently get very short binary codes, while rare characters receive longer ones.
