@@ -3,7 +3,24 @@
 #include <iostream>
 using namespace std;
 
-void countfreq (string filename, int freq[256]){
+void countfreq(string filename, int freq[256])
+{
+    for (int i = 0; i < 256; i++)
+    {
+        freq[i] = 0; // sets every letter count to 0
+    }
+    ifstream file(filename, ios::binary); // tries opening the file and reads the bytes exactly as they are
+    if (!file)
+    {
+        cout << "Could not open file " << filename << endl;
+        return; // couldnt access the file
+    }
+    char c;
+    while (file.get(c))
+    {
+        freq[(unsigned char)c]++; //
+    }
 
-
+    file.close();
 }
+
