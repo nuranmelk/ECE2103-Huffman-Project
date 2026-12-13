@@ -2,7 +2,7 @@
 #include "FrequencyTable.h"
 using namespace std;
 
-int main()
+int main() // Thanks for eliminating my Branch :D
 {
     int freq[256];
     countfreq("../tests/paragraph.txt", freq);
