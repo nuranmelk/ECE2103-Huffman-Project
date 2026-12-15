@@ -23,11 +23,6 @@ class BitWriter
 			
 		}
 
-		void flush() 
-		{
-			
-		}
-	
 public:
 	BitWriter() 
 	{
