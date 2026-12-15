@@ -1,34 +1,19 @@
 #pragma once // Insures a header is included only once during compilation
 #include<string>
-#include<new>
-#include<iostream>
-
-using namespace std;
-
+#include<fstream>
 class BitWriter
 {
-	private:
-		buffer;
-		bit_counter;
-		Outtofile;
+private:
+	unsigned char buffer;
+	int bit_counter;
+	std::ofstream Outtofile;
 
-
-		int Writebit(bit) 
-		{
-			
-		}
-
-		void WriteByte() 
-		{
-			
-		}
+	void WriteByte(); //Writes the bytes saved in buffer in the output file.
 
 public:
-	BitWriter() 
-	{
-		bit_array buffer;
-		int bit_counter = 0;
-		Outtofile;
-	
-	}
-}
+	BitWriter();
+
+	void WriteBit(unsigned char bit);
+
+	void Flush();
+};
