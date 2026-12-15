@@ -13,7 +13,7 @@ private:
 public:
 	BitWriter();
 
-	void WriteBit(unsigned char bit);
+	void WriteBit(bool bit);
 
 	void Flush();
 };
