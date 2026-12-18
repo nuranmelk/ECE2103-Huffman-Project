@@ -10,10 +10,6 @@ BitWriter::BitWriter()
 
 }
 
-
-
-
-
 void BitWriter::WriteBit(bool bit) // reads 8 bits and lumps them into bytes, fills buffer till 8, public because its connected to the heap.
 {
 		
