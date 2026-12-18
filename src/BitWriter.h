@@ -11,9 +11,13 @@ private:
 	void WriteByte(); //Writes the bytes saved in buffer in the output file.
 
 public:
-	BitWriter();
+	BitWriter(std::string filename);
 
 	void WriteBit(bool bit);
+
+	void WriteBits(const std::string& bits);
+
+	bool IsfileOpen();
 
 	void Flush();
 };

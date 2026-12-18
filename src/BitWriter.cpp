@@ -3,14 +3,23 @@
 #include <iostream>
 using namespace std;
 
-// This is the constructor part, but its definition, also why is the project in C++ and not C, lmao?
-BitWriter::BitWriter()
-	: buffer(0), bit_counter(0), Outtofile("bitfile.com", std::ios::binary)
+// This is the constructor part, but its definition.
+BitWriter::BitWriter(std::string filename)
+	: buffer(0), bit_counter(0), Outtofile(filename, std::ios::binary)
 {
 
 }
 
-void BitWriter::WriteBit(bool bit) // reads 8 bits and lumps them into bytes, fills buffer till 8, public because its connected to the heap.
+void BitWriter::WriteBits(const std::string& bits) // Converts each bit char to a bool and gives it to WriteBit
+{
+	for (size_t i = 0; i < bits.size(); i++)
+	{
+		char l = bits[i];
+		WriteBit(l == '1');
+	}
+}
+
+void BitWriter::WriteBit(bool bit) // Recieves 1 bit, writes it to the buffer, 
 {
 		
 		buffer = buffer << 1;
@@ -22,26 +31,31 @@ void BitWriter::WriteBit(bool bit) // reads 8 bits and lumps them into bytes, fi
 		if (bit_counter == 8) 
 		{
 			WriteByte();// save into the output file
-			buffer = 0;
-			bit_counter = 0;
+			
 		}
 
 }
-
+// Flush must be called after the last bit
 void BitWriter::Flush() //This is just in case of padding bits
 {
-	if (bit_counter > 0 || bit_counter < 8) 
+	if (bit_counter > 0) 
 	{
 		buffer = buffer << (8 - bit_counter);
 		WriteByte();
-		buffer = 0;
-		bit_counter = 0;
+		
 	}
-	if (bit_counter == 8)
-		return;
+	
+}
+
+bool BitWriter::IsfileOpen()
+{
+	return Outtofile.is_open(); //
 }
 
 void BitWriter::WriteByte() //Writes the bytes saved in buffer in the output file.
 {
-	Outtofile.write(reinterpret_cast<const char*>(&buffer),1);// gets memory addr of buffer and writes 1 byte
+	
+	Outtofile.write(reinterpret_cast<const char*>(&buffer),1);// gets memory address of buffer and writes 1 byte
+	buffer = 0; // resets bit_counter and buffer after each byte.
+	bit_counter = 0;
 }
