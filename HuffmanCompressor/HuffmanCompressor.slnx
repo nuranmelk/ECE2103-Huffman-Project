@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="HuffmanCompressor.vcxproj" Id="c2e1e609-274e-41fc-942d-5ebabb0a939e" />
+</Solution>
