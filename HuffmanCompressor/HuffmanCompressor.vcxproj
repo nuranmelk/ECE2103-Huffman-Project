@@ -20,11 +20,13 @@
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="..\src\BitWriter.cpp" />
+    <ClCompile Include="..\src\Compression.cpp" />
     <ClCompile Include="..\src\FrequencyTable.cpp" />
     <ClCompile Include="..\src\main.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="..\src\BitWriter.h" />
+    <ClInclude Include="..\src\Compression.h" />
     <ClInclude Include="..\src\FrequencyTable.h" />
     <ClInclude Include="..\src\HuffmanNode.h" />
     <ClInclude Include="..\src\MinHeap.h" />
@@ -32,6 +34,12 @@
   <ItemGroup>
     <None Include="..\.gitignore" />
     <None Include="..\README.md" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="..\tests\empty.txt" />
+    <Text Include="..\tests\paragraph.txt" />
+    <Text Include="..\tests\single.txt" />
+    <Text Include="..\tests\small.txt" />
   </ItemGroup>
   <PropertyGroup Label="Globals">
     <VCProjectVersion>18.0</VCProjectVersion>

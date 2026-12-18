@@ -24,6 +24,9 @@
     <ClCompile Include="..\src\main.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="..\src\Compression.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="..\src\BitWriter.h">
@@ -38,9 +41,18 @@
     <ClInclude Include="..\src\MinHeap.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="..\src\Compression.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <None Include="..\.gitignore" />
     <None Include="..\README.md" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="..\tests\empty.txt" />
+    <Text Include="..\tests\paragraph.txt" />
+    <Text Include="..\tests\single.txt" />
+    <Text Include="..\tests\small.txt" />
   </ItemGroup>
 </Project>
