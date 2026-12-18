@@ -1,15 +1,18 @@
+#pragma once 
 #include<iostream>
 #include<new>
+#include "HuffmanNode.h"
 
 using namespace std;
 
 class Heap
 {
 private:
-	int* arr;
+	HuffmanNode** arr;
 	int size; //Actual size of the dynamic array
 	int capacity;  //Max size of the dynamic array
 
+	
 	//Helper Functions:To get the index of parent,left and right child
 	int getLeftChildIndex(int parentIndex)
 	{
@@ -53,7 +56,7 @@ private:
 			return;
 
 		//OtherWise:
-		int* newArr = new (nothrow)int[capacity * 2];
+		HuffmanNode** newArr = new (nothrow)HuffmanNode*[capacity * 2];
 
 		if (newArr != nullptr)
 		{
@@ -70,7 +73,7 @@ private:
 
 	void swap(int i1, int i2)
 	{
-		int temp = arr[i1];
+		HuffmanNode* temp = arr[i1];
 		arr[i1] = arr[i2];
 		arr[i2] = temp;
 
@@ -80,7 +83,7 @@ private:
 	{
 		int index = size - 1;
 		
-		while (hasParent(index) && arr[getParentIndex(index)] > arr[index])
+		while (hasParent(index) && arr[getParentIndex(index)]->freq > arr[index]->freq)
 		{
 			//If true,then we must swap
 			swap(getParentIndex(index), index);
@@ -95,10 +98,10 @@ private:
 		while (hasLeftChild(index))
 		{
 			int smallestChildIndex = getLeftChildIndex(index);
-			if (hasRightChild(index) && arr[getRightChildIndex(index)] < arr[smallestChildIndex])
+			if (hasRightChild(index) && arr[getRightChildIndex(index)]->freq < arr[smallestChildIndex]->freq)
 				smallestChildIndex = getRightChildIndex(index);
 
-			if (arr[index] < arr[smallestChildIndex])
+			if (arr[index]->freq < arr[smallestChildIndex]->freq)
 				break;
 			else
 			{
@@ -109,18 +112,21 @@ private:
 		}
 	}
 public:
+	int getSize(){
+		return size;
+	}
 	Heap()
 	{
 		size = 0;
 		capacity = 10;
-		arr = new (nothrow)int[capacity];
+		arr = new (nothrow)HuffmanNode*[capacity];
 	}
 
 	~Heap()
 	{
 		delete[]arr;
 	}
-	void Add(int item)
+	void Add(HuffmanNode* item)
 	{
 		//1st step:we need to check if there is enough space to add a new item
 		ensureHeapCapacity();
@@ -133,7 +139,7 @@ public:
 		heapifyUp();
 	}
 
-	bool Poll(int* item = nullptr)
+	bool Poll(HuffmanNode** item = nullptr)
 	{
 		//Check if the array is empty
 		if (size == 0)
