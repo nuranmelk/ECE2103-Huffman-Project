@@ -1,9 +1,11 @@
 #include <iostream>
 #include "FrequencyTable.h"
 #include "MinHeap.h"
+#include "Bitwriter.h"
+#include "Compression.h"
 using namespace std;
 
-int main() 
+/*int main()
 {
     int freq[256];
     Heap myheap;
@@ -25,4 +27,20 @@ int main()
         cout << node->letter << ": " << node->freq << endl;
     }
     return 0;
+}*/
+
+//int main() 
+//{
+//    BitWriter w("t1.bin");
+//    w.WriteBits("10100110001100001010011");
+//    w.Flush();
+//}
+
+int main() 
+{
+    string codes[256];
+    codes['a'] = "0";
+    codes['b'] = "10";
+    codes['c'] = "11";
+    cout << compress("abcab.txt","abcab.txt.com",codes)<<endl;
 }

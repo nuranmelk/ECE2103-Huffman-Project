@@ -34,12 +34,20 @@
   <ItemGroup>
     <None Include="..\.gitignore" />
     <None Include="..\README.md" />
+    <None Include="..\tests\abcab.txt.com" />
+    <None Include="..\tests\t1.bin" />
+    <None Include="..\tests\t2.bin" />
+    <None Include="..\tests\t3.bin" />
+    <None Include="..\tests\t4.bin" />
+    <None Include="..\tests\t6.bin" />
   </ItemGroup>
   <ItemGroup>
+    <Text Include="..\tests\abcab.txt" />
     <Text Include="..\tests\empty.txt" />
     <Text Include="..\tests\paragraph.txt" />
     <Text Include="..\tests\single.txt" />
     <Text Include="..\tests\small.txt" />
+    <Text Include="M5 testers.txt" />
   </ItemGroup>
   <PropertyGroup Label="Globals">
     <VCProjectVersion>18.0</VCProjectVersion>

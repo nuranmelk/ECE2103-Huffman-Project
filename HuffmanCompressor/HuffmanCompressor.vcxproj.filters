@@ -42,17 +42,41 @@
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="..\src\Compression.h">
-      <Filter>Source Files</Filter>
+      <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <None Include="..\.gitignore" />
     <None Include="..\README.md" />
+    <None Include="..\tests\t1.bin">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\tests\t2.bin">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\tests\t3.bin">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\tests\t4.bin">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\tests\t6.bin">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\tests\abcab.txt.com">
+      <Filter>Source Files</Filter>
+    </None>
   </ItemGroup>
   <ItemGroup>
     <Text Include="..\tests\empty.txt" />
     <Text Include="..\tests\paragraph.txt" />
     <Text Include="..\tests\single.txt" />
     <Text Include="..\tests\small.txt" />
+    <Text Include="M5 testers.txt">
+      <Filter>Source Files</Filter>
+    </Text>
+    <Text Include="..\tests\abcab.txt">
+      <Filter>Source Files</Filter>
+    </Text>
   </ItemGroup>
 </Project>

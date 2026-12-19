@@ -22,7 +22,7 @@ void countfreq(string filename, int freq[256])
     char c;
     while (file.get(c))
     {
-        freq[(unsigned char)c]++; //
+        freq[(unsigned char)c]++;
     }
 
     file.close();

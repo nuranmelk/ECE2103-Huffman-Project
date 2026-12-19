@@ -4,13 +4,13 @@
 using namespace std;
 
 // This is the constructor part, but its definition.
-BitWriter::BitWriter(std::string filename)
+BitWriter::BitWriter(string filename)
 	: buffer(0), bit_counter(0), Outtofile(filename, std::ios::binary)
 {
 
 }
 
-void BitWriter::WriteBits(const std::string& bits) // Converts each bit char to a bool and gives it to WriteBit
+void BitWriter::WriteBits(const string& bits) // Converts each bit char to a bool and gives it to WriteBit
 {
 	for (size_t i = 0; i < bits.size(); i++)
 	{
