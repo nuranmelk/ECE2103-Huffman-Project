@@ -27,6 +27,12 @@
     <ClCompile Include="..\src\Compression.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="..\src\HuffmanTree.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="BitReader.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="..\src\BitWriter.h">
@@ -42,6 +48,12 @@
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="..\src\Compression.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\HuffmanTree.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="BitReader.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>
@@ -72,9 +84,6 @@
     <Text Include="..\tests\paragraph.txt" />
     <Text Include="..\tests\single.txt" />
     <Text Include="..\tests\small.txt" />
-    <Text Include="M5 testers.txt">
-      <Filter>Source Files</Filter>
-    </Text>
     <Text Include="..\tests\abcab.txt">
       <Filter>Source Files</Filter>
     </Text>

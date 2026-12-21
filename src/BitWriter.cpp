@@ -15,7 +15,7 @@ void BitWriter::WriteBits(const string& bits) // Converts each bit char to a boo
 	for (size_t i = 0; i < bits.size(); i++)
 	{
 		char l = bits[i];
-		WriteBit(l == '1');
+		WriteBit(l == '1'); // if 1 its true, else 0 is false
 	}
 }
 
@@ -49,7 +49,7 @@ void BitWriter::Flush() //This is just in case of padding bits
 
 bool BitWriter::IsfileOpen()
 {
-	return Outtofile.is_open(); //
+	return Outtofile.is_open(); 
 }
 
 void BitWriter::WriteByte() //Writes the bytes saved in buffer in the output file.

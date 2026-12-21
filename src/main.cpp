@@ -5,7 +5,7 @@
 #include "Compression.h"
 using namespace std;
 
-/*int main()
+int main()
 {
     int freq[256];
     Heap myheap;
@@ -27,7 +27,7 @@ using namespace std;
         cout << node->letter << ": " << node->freq << endl;
     }
     return 0;
-}*/
+}
 
 //int main() 
 //{
@@ -36,11 +36,11 @@ using namespace std;
 //    w.Flush();
 //}
 
-int main() 
-{
-    string codes[256];
-    codes['a'] = "0";
-    codes['b'] = "10";
-    codes['c'] = "11";
-    cout << compress("abcab.txt","abcab.txt.com",codes)<<endl;
-}
+//int main() 
+//{
+//    string codes[256];
+//    codes['a'] = "0";
+//    codes['b'] = "10";
+//    codes['c'] = "11";
+//    cout << compress("abcab.txt","abcab.txt.com",codes)<<endl;
+//}

@@ -22,14 +22,18 @@
     <ClCompile Include="..\src\BitWriter.cpp" />
     <ClCompile Include="..\src\Compression.cpp" />
     <ClCompile Include="..\src\FrequencyTable.cpp" />
+    <ClCompile Include="..\src\HuffmanTree.cpp" />
     <ClCompile Include="..\src\main.cpp" />
+    <ClCompile Include="BitReader.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="..\src\BitWriter.h" />
     <ClInclude Include="..\src\Compression.h" />
     <ClInclude Include="..\src\FrequencyTable.h" />
     <ClInclude Include="..\src\HuffmanNode.h" />
+    <ClInclude Include="..\src\HuffmanTree.h" />
     <ClInclude Include="..\src\MinHeap.h" />
+    <ClInclude Include="BitReader.h" />
   </ItemGroup>
   <ItemGroup>
     <None Include="..\.gitignore" />
@@ -47,7 +51,6 @@
     <Text Include="..\tests\paragraph.txt" />
     <Text Include="..\tests\single.txt" />
     <Text Include="..\tests\small.txt" />
-    <Text Include="M5 testers.txt" />
   </ItemGroup>
   <PropertyGroup Label="Globals">
     <VCProjectVersion>18.0</VCProjectVersion>
