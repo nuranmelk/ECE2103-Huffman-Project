@@ -3,7 +3,11 @@
 #include "MinHeap.h"
 #include "Bitwriter.h"
 #include "Compression.h"
+#include "BitReader.h"
+#include <filesystem>
+
 using namespace std;
+
 
 int main()
 {
@@ -29,6 +33,22 @@ int main()
     return 0;
 }
 
+
+ // Tests for M5 and M6
+  
+//int main()
+//{
+//    cout << std::filesystem::current_path() << endl;
+//    BitReader r("C:/nuranmelk/ECE2103-Huffman-Project/HuffmanCompressor/abcab.txt.com");
+//    cout << r.rIsfileOpen() << endl; 
+//    bool b;
+//    while (r.ReadBit(b))
+//    {
+//        cout << b;
+//    }
+//    cout << endl;
+//}
+
 //int main() 
 //{
 //    BitWriter w("t1.bin");
@@ -44,3 +64,7 @@ int main()
 //    codes['c'] = "11";
 //    cout << compress("abcab.txt","abcab.txt.com",codes)<<endl;
 //}
+
+
+
+

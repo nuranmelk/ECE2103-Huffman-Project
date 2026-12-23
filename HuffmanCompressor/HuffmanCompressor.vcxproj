@@ -20,20 +20,24 @@
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="..\src\BitWriter.cpp" />
+    <ClCompile Include="..\src\CodFile.cpp" />
     <ClCompile Include="..\src\Compression.cpp" />
     <ClCompile Include="..\src\FrequencyTable.cpp" />
     <ClCompile Include="..\src\HuffmanTree.cpp" />
     <ClCompile Include="..\src\main.cpp" />
     <ClCompile Include="BitReader.cpp" />
+    <ClCompile Include="Decompression.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="..\src\BitWriter.h" />
+    <ClInclude Include="..\src\CodFile.h" />
     <ClInclude Include="..\src\Compression.h" />
     <ClInclude Include="..\src\FrequencyTable.h" />
     <ClInclude Include="..\src\HuffmanNode.h" />
     <ClInclude Include="..\src\HuffmanTree.h" />
     <ClInclude Include="..\src\MinHeap.h" />
     <ClInclude Include="BitReader.h" />
+    <ClInclude Include="Decompression.h" />
   </ItemGroup>
   <ItemGroup>
     <None Include="..\.gitignore" />
