@@ -10,6 +10,6 @@
         letter = c;
         left= nullptr;
         right= nullptr;
-
+        //nullptr on both left and rihgt means its a leaf 
     }
  };
