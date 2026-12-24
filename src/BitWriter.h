@@ -13,7 +13,7 @@ All of that is responsible in writing the (.com( file.
 class BitWriter
 {
 private:
-	unsigned char buffer;
+	unsigned char buffer; // deals with bits
 	int bit_counter;
 	ofstream Outtofile;
 
