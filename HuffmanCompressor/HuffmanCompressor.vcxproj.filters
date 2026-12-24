@@ -30,13 +30,16 @@
     <ClCompile Include="..\src\HuffmanTree.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="BitReader.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
     <ClCompile Include="..\src\CodFile.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="Decompression.cpp">
+    <ClCompile Include="..\src\HuffmanCode.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\BitReader.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\Decompression.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
@@ -59,45 +62,27 @@
     <ClInclude Include="..\src\HuffmanTree.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="BitReader.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
     <ClInclude Include="..\src\CodFile.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="Decompression.h">
+    <ClInclude Include="..\src\HuffmanCode.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\BitReader.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\Decompression.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <None Include="..\.gitignore" />
     <None Include="..\README.md" />
-    <None Include="..\tests\t1.bin">
-      <Filter>Source Files</Filter>
-    </None>
-    <None Include="..\tests\t2.bin">
-      <Filter>Source Files</Filter>
-    </None>
-    <None Include="..\tests\t3.bin">
-      <Filter>Source Files</Filter>
-    </None>
-    <None Include="..\tests\t4.bin">
-      <Filter>Source Files</Filter>
-    </None>
-    <None Include="..\tests\t6.bin">
-      <Filter>Source Files</Filter>
-    </None>
-    <None Include="..\tests\abcab.txt.com">
-      <Filter>Source Files</Filter>
-    </None>
   </ItemGroup>
   <ItemGroup>
     <Text Include="..\tests\empty.txt" />
     <Text Include="..\tests\paragraph.txt" />
     <Text Include="..\tests\single.txt" />
     <Text Include="..\tests\small.txt" />
-    <Text Include="..\tests\abcab.txt">
-      <Filter>Source Files</Filter>
-    </Text>
   </ItemGroup>
 </Project>
