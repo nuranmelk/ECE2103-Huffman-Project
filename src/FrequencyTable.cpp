@@ -13,6 +13,10 @@ void countfreq(string filename, int freq[256])
     {
         freq[i] = 0; // sets every letter count to 0
     }
+    /*
+    ifstream = input file stream, for reading.
+    ios::binary = read every byte exactly as it is
+    */
     ifstream file(filename, ios::binary); // tries opening the file and reads the bytes exactly as they are
     if (!file)
     {

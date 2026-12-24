@@ -1,7 +1,7 @@
 #pragma once 
  struct HuffmanNode{
     int freq;
-    unsigned char letter; // unsigned so bytes above 127 aren't negative, keeps it 0–255
+    unsigned char letter;  //unsigned char to keep bytes from 0-255 and not -128-127
     HuffmanNode* left;
     HuffmanNode* right;
 

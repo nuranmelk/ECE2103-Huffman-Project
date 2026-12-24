@@ -48,10 +48,6 @@ int main(int argc, char* argp[])
 		if (root != nullptr) {
 			walk(root, "", codes);
 		}
-		if (root->left == nullptr && root->right == nullptr) 
-		{
-			codes[root->letter] = "0";
-		}
 		int compressor = compress(filename, filename+".com",codes);
 		if (compressor == -1) 
 		{
